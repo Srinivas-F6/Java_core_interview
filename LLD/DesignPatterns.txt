@@ -117,7 +117,6 @@ Behavioral	     Strategy, Observer, State
 I. Creational Design Patterns:
 
 
-
 1. Factory Method Pattern
   Interview definition:
   The Factory Method Pattern is a creational design pattern that defines an interface or abstract method for creating an object
@@ -174,7 +173,8 @@ Instance: An object created from a class.
 
 
 
-Structural Design Patterns:
+II. Structural Design Patterns:
+
   These are the design patterns that deal with how classes and objects are orgainzed to form larger structures.
 
 
@@ -193,3 +193,21 @@ Structural Design Patterns:
     In simple words, Decorator Pattern allows us to add new features to an existing object by wrapping it inside another object.
 
     
+  3. Proxy:
+    The Proxy Design Pattern is a structural design pattern that provides a substitute or placeholder object to control 
+    access to another object, called the Real Subject.
+
+    In simple words, A Proxy acts as an intermediate object between the client and the actual object. It controls how and
+    when the client can access the actual object.
+
+
+III. Behavioral Design Patterns:
+  
+  Behavioral Design Patterns are design patterns that focus on communication and interaction between objects and classes,
+  defining how responsibilities are distributed among them to achieve flexible and loosely coupled systems.
+
+
+  1. Observer:
+    It is a design pattern where one object automatically notifies multiple other objects whenever any change or event occurs.
+    
+  
