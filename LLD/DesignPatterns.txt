@@ -208,6 +208,20 @@ III. Behavioral Design Patterns:
 
 
   1. Observer:
+    The Observer Design Pattern is a behavioral design pattern that establishes a one-to-many dependency between objects.
+    Whenever the state of one object (Subject) changes, all its dependent objects (Observers) are automatically notified and updated.
+
+
     It is a design pattern where one object automatically notifies multiple other objects whenever any change or event occurs.
+
+  
+  2. Strategy:
+    The Strategy Design Pattern is a behavioral design pattern that defines a family of algorithms, encapsulates each 
+    algorithm into a separate class, and makes them interchangeable at runtime.
+
+    In simple words, Instead of implementing multiple algorithms inside one class using if-else or switch statements,
+    we create separate classes for each algorithm and select the required one at runtime.
     
+
+  
   
