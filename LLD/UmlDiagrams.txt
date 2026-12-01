@@ -115,3 +115,108 @@ Structural UML Diagrams:
 
 -------------------------------------------------------------------------------------------------------------------------------
   
+
+Behavioral UML Diagrams:
+  They describe what happens inside the system when users perform different operations.
+
+  For example, when a customer places an order:
+    Customer selects products.
+    System validates the cart.
+    System calculates the total.
+    Payment is initiated.
+    Order is confirmed.
+
+  
+
+  1. Use Case Diagram:
+    A Use Case Diagram represents the functional requirements of a system by showing its actors, use cases and 
+    their interactions.
+
+    It answers:
+      Who uses the application?
+      What operations can they perform?
+      What functionalities does the application provide?
+
+    In an e-commerce application:
+    
+    Actor                  use cases
+    Customer               Register,Login,Browse, Add to cart, orders
+    Admin                  Add products, Update and delete
+
+  
+  2. Activity Diagram:
+    An Activity Diagram represents the workflow of activities and decisions involved in a particular process.
+    Ex: customer places an order
+                                 
+                                  Start
+                                    |
+                              Browse Products
+                                    |
+                                Add to Cart
+                                    |
+                                  Checkout
+                                    |
+                                Make Payment
+                                     |
+                                Payment Successful?
+                                  /       \
+                                Yes        No
+                                 |          |
+                                Create     Retry
+                                Order      Payment
+                                 |
+                                End
+
+  
+  3. State machine Diagram:
+    A State Machine Diagram represents the different states of an object and the transitions between those states based on events.
+    A State Machine Diagram represents the lifecycle of an object.
+
+  
+  4. Sequence Diagram:
+    A Sequence Diagram represents interactions between actors and objects in chronological order.
+    Ex: Customer places an order
+                                  Customer
+                                     |
+                                     | placeOrder()
+                                     v
+                                  OrderController
+                                     |
+                                     | createOrder()
+                                     v
+                                  OrderService
+                                     |
+                                     | processPayment()
+                                     v
+                                  PaymentService
+                                     |
+                                     | paymentResult
+                                     v
+                                  OrderService
+
+  5. Communication Diagram:
+    A Communication Diagram represents interactions between objects by emphasizing their structural relationships
+    and numbered messages.
+
+    It conveys similar interaction information to a Sequence Diagram, but focuses more on object connections
+    than on a vertical timeline.
+
+  6. Interaction Diagram:
+    An Interaction Overview Diagram represents the overall control flow between different interactions.
+    Imagine an online shopping application:
+      User logs in.
+      User places an order.
+      Payment is processed.
+      Order is confirmed.
+
+    Each step might have a detailed Sequence Diagram. 
+    The Interaction Overview Diagram connects these interactions into one overall workflow.
+
+  7. Timing Diagram:
+    A Timing Diagram represents the behavior of objects or components over time, particularly their state changes 
+    and timing constraints.
+
+    Ex: A payment request:
+       - At 0 seconds → Request initiated.
+       - At 2 seconds → Payment processing.
+       - At 5 seconds → Payment successful.
