@@ -1,0 +1,117 @@
+UML (Unified Modeling Language):
+  UML is a standardized visual modeling language used to visualize, specify, design and document the structure and 
+  behavior of a software system.
+
+  In Simple words, UML helps us represent how a software application works and how its different components interact with each 
+  other before or during implementation.
+
+
+Imagine you're developing an online shopping application: 
+  Before writing code, you need to understand these points............
+
+   1. Who will use the application?
+   2. What operations can users perform?
+   3. What classes are required?
+   4. How are Customer, Product and Order related?
+
+
+UML is especially useful for:
+  1. understanding complex systems.
+  2. communicating design with other developers.
+  3. planning object-oriented applications.
+
+
+Types of UML Diagrams :
+
+UML diagrams are broadly divided into two categories.
+
+1. Structural Diagrams  -- Describe what the system consists of
+   - Class Diagram
+   - Component Diagram
+   - Package Diagram
+   - Profile Diagram
+   - Object Diagram
+   - Deployment Diagram
+   - Composite Structure Diagram
+
+2. Behavioral Diagrams  -- Describes how the system behaves
+   - Use case Diagram
+   - State machine Diagram
+   - Communication Diagram
+   - Timing Diagram
+   - Activity Diagram
+   - Sequence Diagram
+   - Interaction Diagram
+
+
+How to approach UML for a project :
+
+  1. Understand requirements                  -- what should the application do  
+  2. Identify Actors and use Cases            -- who interacts with the application
+  3. Identify classes and relationships       -- what objects are required
+  4. Understand object interactions           -- How do objects communicate
+  5. Model workflow and states                -- what are the steps and state changes
+  6. Complete UML Documentation               -- Validate and organize diagrams
+
+
+
+Structural UML Diagrams:
+  They describe what the system contains and how its elements are organized and related.
+
+
+1. Class Diagram:
+  A Class Diagram represents the static structure of a system by showing classes, their attributes, operations and relationships.
+
+  In a e-commerece application, we might have -- users, orders, product, cart, payment.
+  a) A Customer can place multiple Orders. An Order contains order items and has a payment.
+  b) A Class Diagram helps us visualize these classes and relationships before implementing them.
+
+
+2. Object Diagram:
+  An Object Diagram represents a snapshot of objects and their relationships at a particular moment in time.
+
+
+3. Component Diagram:
+  A Component Diagram represents the organization and dependencies of software components within a system.
+  Imagine MIP have react fronted, spring boot backend, Authentication module, Investment module, MySQL module.
+  A Component Diagram explains how these larger software components are organized and depend on each other.
+
+
+4. Deployment Diagram:
+  A Deployment Diagram represents the physical deployment of software artifacts on hardware or execution environments.
+  Consider an application:
+    frontend ---> vercel
+    backend  ---> render
+    database ---> Aiven
+    Images   ---> Cloudinary
+  A Deployment Diagram explains where the application components run and how the deployment nodes communicate.
+
+
+5. Package Diagram:
+  A Package Diagram represents how related model elements are grouped into packages and how those packages depend on each other.
+  consider springboot application:
+    controller
+    service
+    respository
+    model
+    dto      these are all different packages.
+
+
+6. Composite Structure diagram:
+  A Composite Structure Diagram shows the internal structure of a class or component, including its parts, ports and connectors.
+  Example, a paymentprocessor internally contains:
+    a) paymentvalidator
+    b) paymentgateway
+
+
+7. Profile Diagram:
+  A Profile Diagram represents custom UML extensions using stereotypes, tagged values and constraints.
+  In simple words, it allows us to extend UML with domain-specific concepts.
+
+  For example, we can introduce custom stereotypes:
+     «entity»
+     «service»
+     «controller»
+
+-------------------------------------------------------------------------------------------------------------------------------
+  
