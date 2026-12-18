@@ -221,5 +221,33 @@ Behavioral UML Diagrams:
        - At 2 seconds → Payment processing.
        - At 5 seconds → Payment successful.
 
+  
+  
+  ----------------------------------------------------------------------------------------------------------------------------
+
+  Sequence Diagrams:
+     
+    A Sequence Diagram is a UML behavioral diagram that represents how different actors and objects communicate with each
+    other over time to complete a particular operation.
+
+
+    The main focus is:
+      - Who sends a request?
+      - Which object receives it?
+      - What happens next?
+      - In what order do the interactions occur?
+    
+    Basic 5 components:
+
+      Actor:  Represents the roles played by the users, external equipment
+      Object: Represents an object or component participating in the interaction. Ex: UserController, UserService
+      Lifeline: A vertical dashed line below an actor or object. It represents that participant's existence during the interaction.
+      Activation Bar: A thin rectangle on a lifeline showing when a participant is executing an operation.
+      Messages: Horizontal arrows showing communication between participants.
+
+
+  Usecase Diagram:
+    A Use Case Diagram is a UML behavioral diagram that shows how external users or systems interact with your application
+    and what functionalities the application provides.
 
   
