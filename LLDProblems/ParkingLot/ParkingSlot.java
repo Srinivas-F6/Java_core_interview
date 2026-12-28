@@ -25,10 +25,6 @@ public class ParkingSlot {
     }
 
 
-    public void bookSlot(Ticket ticket){
-       
-    }
-
 }
 
 
